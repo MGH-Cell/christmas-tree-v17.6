@@ -40,13 +40,13 @@ python -m http.server 8123 --bind 127.0.0.1
 
 或直接访问上面的 GitHub Pages 在线地址。
 
-**依赖 CDN**（保持单文件体积 ~90 KB）：`three@0.160.0`、`three/addons`、`@mediapipe/tasks-vision@0.10.3`、Google Fonts、MediaPipe 手势模型。Three.js 与后处理是首屏静态依赖；MediaPipe 是懒加载，失败只影响手势，不影响 3D 画面与鼠标/键盘交互。
+**依赖 CDN**（单文件约 148 KB）：`three@0.160.0`、`three/addons`、`@mediapipe/tasks-vision@0.10.3`、MediaPipe 手势模型。默认的 Great Vibes 花体字已 **base64 内联**，不受 Google Fonts 可用性影响（字体切换面板里其余字体仍走 Google Fonts）。Three.js 与后处理是首屏静态依赖；MediaPipe 是懒加载，失败只影响手势，不影响 3D 画面与鼠标/键盘交互。
 
 ## 文件
 
 | 文件 | 说明 |
 | --- | --- |
-| `index.html` | 完整单文件应用（HTML + CSS + JS 全部内联，约 90 KB） |
+| `index.html` | 完整单文件应用（HTML + CSS + JS + 花体字体全部内联，约 148 KB） |
 | `shots/preview.png` | 聚合态实测截图 |
 | `README.md` | 本文档 |
 
